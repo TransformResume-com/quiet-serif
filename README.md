@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/quiet-serif?ref=github)
 
-![Quiet Serif template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a209b5-24c7-702e-b1a6-04867bb8bcdf/1796439655571.webp)
+![Quiet Serif](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a209b5-24c7-702e-b1a6-04867bb8bcdf/1796439655571.webp)
 
 [Download the sample PDF](quiet-serif.pdf)
 
