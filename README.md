@@ -16,6 +16,14 @@ A quiet, classic one-page resume set in an elegant serif, with a centred small-c
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A quiet, classic one-page resume set in an elegant serif, with a centred small-caps name, small-caps section titles over hairline rules and dot bullets hanging in the margin.
+
+## Keywords
+
+Quiet Serif resume template, Quiet Serif resume, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
